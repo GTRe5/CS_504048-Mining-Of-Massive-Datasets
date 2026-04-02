@@ -1,1 +1,1 @@
-# CS_504048-Mining-Of-Massive-Datasets
+# CS_504048-Mining-of-Massive-Datasets
